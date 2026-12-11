@@ -1,6 +1,6 @@
 # Database upgrade and legacy import
 
-Use the [production runbook](PRODUCTION_UPGRADE.md) ([עברית](PRODUCTION_UPGRADE_HE.md)) to verify whether the real installation is at /root/shabbat or /root/shabat, back up stopped state and preserve the session. Existing 3.0/3.1 SQLite deployments keep their data and run the migration/schema gate; they do not run legacy import again. Version 3.2.0 preserves migrations 001–016 and adds migration 017 for holiday templates. [Upgrade an existing SQLite deployment](UPDATE_3_2.md).
+Use the [production runbook](PRODUCTION_UPGRADE.md) ([עברית](PRODUCTION_UPGRADE_HE.md)) to verify whether the real installation is at /root/shabbat or /root/shabat, back up stopped state and preserve the session. Existing 3.0/3.1 SQLite deployments keep their data and run the migration/schema gate; they do not run legacy import again. Version 3.2.0 preserves migrations 001–016 and adds migration 017 for holiday templates. The [3.2.0 update guide](UPDATE_3_2.md) covers those installations. From an existing 3.2.0 installation, follow the [3.2.1 update guide](UPDATE_3_2_1.md) ([עברית](UPDATE_3_2_1_HE.md)). Version 3.2.1 keeps the same schema and groups.
 
 ## File-based legacy import
 

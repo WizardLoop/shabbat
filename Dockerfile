@@ -1,4 +1,4 @@
-FROM composer:2.11.3@sha256:4e5f671c4a5784b422c20fcb993a38da96529438889dbce40be27c452d18dd6d AS composer
+FROM composer/composer:2.11.4@sha256:4838f65bd8cb62ea346ae7eb9405c2f959514d532dfaad642abfb5a1ed738a6e AS composer
 FROM php:8.4.28-cli-bookworm@sha256:93a0fed307238c5645ccff9d4b87625bd5b96fdfa987e243dab531fd6140bac8
 RUN apt-get update \
     && apt-get install -y --no-install-recommends ca-certificates tzdata libsqlite3-dev libonig-dev libxml2-dev libzip-dev unzip curl build-essential pkg-config \
@@ -24,6 +24,7 @@ RUN curl --fail --location --proto '=https' --tlsv1.2 https://pecl.php.net/get/i
     && rm -rf /tmp/igbinary-3.2.16 /tmp/igbinary-3.2.16.tgz \
     && php -r 'if (!extension_loaded("igbinary") || phpversion("igbinary") !== "3.2.16") { throw new RuntimeException("Pinned igbinary extension is unavailable."); }'
 COPY --from=composer /usr/bin/composer /usr/local/bin/composer
+RUN echo '564e8ef1c09f08d3e3244b652e61379ee5153a8ea014debce0490ac9f81ec8de  /usr/local/bin/composer' | sha256sum -c -
 COPY resources/php/99-shabbat-runtime.ini /usr/local/etc/php/conf.d/99-shabbat-runtime.ini
 WORKDIR /app
 COPY composer.json composer.lock ./

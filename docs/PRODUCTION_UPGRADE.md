@@ -1,6 +1,6 @@
 # Production upgrade to 3.1.1
 
-For the 3.2.0 update of a running SQLite installation, use [the current update guide](UPDATE_3_2.md). The procedure below documents the 3.1.1 legacy cutover.
+For a bot running 3.2.0, use the [3.2.1 update guide](UPDATE_3_2_1.md). Earlier SQLite deployments should first consult the [3.2.0 update guide](UPDATE_3_2.md). The procedure below documents the 3.1.1 legacy cutover.
 
 [עברית](PRODUCTION_UPGRADE_HE.md) · [README](../README.md) · [Import mapping](MIGRATION.md) · [Permission recovery](PERMISSION_RECOVERY.md)
 

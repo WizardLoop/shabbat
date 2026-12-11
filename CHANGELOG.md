@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.2.1 - 2026-12-11
+
+- Update Composer from 2.11.3 to 2.11.4 in Docker, CI and release packaging. The [upstream release](https://getcomposer.org/changelog/2.11.4) includes security fixes for processing untrusted projects, repositories and archives.
+- Keep the PHP 8.4.28 production image baseline, Composer lock, MadelineProto 8.23.1, local patches and database schema unchanged. Operators upgrading from 3.2.0 can reuse their SQLite and session volumes. See the [Compose upgrade guide](docs/UPDATE_3_2_1.md) ([עברית](docs/UPDATE_3_2_1_HE.md)).
+
 ## 3.2.0 - 2026-11-26
 
 - My Groups lists manageable groups, five per page, and only offers a next page when more results exist.

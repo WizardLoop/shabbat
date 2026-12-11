@@ -27,12 +27,14 @@ jobs:
         with:
           php-version: ${{ matrix.version }}
           extensions: pdo_sqlite, mbstring, xml, dom, fileinfo, zlib, zip, igbinary
-          tools: composer:2.11.3
+          tools: composer:2.11.4
           coverage: none
       - name: Verify exact security-patched PHP runtime
         env:
           EXPECTED_PHP_VERSION: ${{ matrix.version }}
         run: php -r 'if (PHP_VERSION !== getenv("EXPECTED_PHP_VERSION")) { fwrite(STDERR, "Unexpected PHP runtime " . PHP_VERSION . "\n"); exit(1); } echo "Verified PHP " . PHP_VERSION . "\n";'
+      - name: Verify Composer version
+        run: composer --no-ansi --version | grep -E '^Composer version 2\.11\.4 '
       - run: composer validate --strict --no-check-all
       - run: composer install --no-interaction --prefer-dist
       - run: composer check-platform-reqs
@@ -77,6 +79,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - name: Check the existing-installation upgrade script
+        run: bash tests/upgrade_compose_321_test.sh
       - run: docker build --build-arg BUILD_COMMIT="${{ github.sha }}" -t shabbat-ci .
       - run: docker run --rm shabbat-ci php bin/runtime-permissions.php --require-non-root
       - run: docker run --rm shabbat-ci php bin/self-check.php --release

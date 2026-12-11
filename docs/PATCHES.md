@@ -1,6 +1,6 @@
 # Offline patch installation
 
-Only two patch sets are active in 3.2.0:
+The two active patch sets are unchanged in 3.2.1.
 
 | Package | Local change | Reviewed source |
 |---|---|---|
