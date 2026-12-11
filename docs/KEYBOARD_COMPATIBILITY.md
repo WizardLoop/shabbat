@@ -1,6 +1,6 @@
 # Keyboard compatibility
 
-Shabbat 3.2.0 converts keyboards immediately before transport through
+Shabbat converts keyboards immediately before transport through
 `Shabbat\Telegram\KeyboardMarkup`. MadelineProto 8.23.1 uses Telegram Layer 234:
 inline keyboards contain `keyboardInlineButtonRow`, `keyboardInlineButton`
 and a nested `InlineButtonType`. Reply keyboards use `keyboardButtonRow`,

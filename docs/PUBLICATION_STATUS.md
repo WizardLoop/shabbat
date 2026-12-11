@@ -1,8 +1,8 @@
 # Publication and release status
 
-## 3.2.0 source and release requirements
+## 3.2.1 source and release requirements
 
-Version 3.2.0 updates group settings, permission recovery, holiday templates, and transition delivery. Existing SQLite deployments apply migration 017 before starting the new image. See the [deployment guide](UPDATE_3_2.md).
+Version 3.2.1 pins Composer 2.11.4 in Docker and GitHub Actions. The bot, application dependency lock and database schema are unchanged from 3.2.0. See the [deployment guide](UPDATE_3_2_1.md) for existing 3.2.0 installations.
 
 The application locks MadelineProto 8.23.1 at its exact Composer source revision.
 Only the rebased Fresh Peer patch and the reviewed BroadcastManager patch remain
@@ -36,7 +36,7 @@ This is evidence for that exact implementation commit. Updated branch heads and 
 
 The release packager reads a clean committed Git tree and verifies exact locked
 runtime sources plus preferred-source supplements before producing
-`shabbat-3.2.0.zip`, `shabbat-3.2.0-corresponding-source.zip`, `SHA256SUMS`
+`shabbat-3.2.1.zip`, `shabbat-3.2.1-corresponding-source.zip`, `SHA256SUMS`
 and `RELEASE_MANIFEST.json`. Archive `build-info.json` records the exact commit
 and source fingerprint. No real configuration, session, database or log belongs
 in an archive. Unpublished archives are for review and isolated testing; release

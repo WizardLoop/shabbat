@@ -65,7 +65,7 @@ Menu languages: `all|he|en|ru|fr|es|pt-br`; scopes: `all|private|operators|group
 
 ## Group command menu upgrade
 
-After installing 3.2.0, an authorized bot operator sends `/setcommands all all` in private. An optional `/setcommands all all preview` shows the operation count without contacting Telegram. Apply again if any updates fail. Restarting the bot alone does not change menus already stored by Telegram.
+When upgrading menus from a release older than 3.2.0, an authorized bot operator sends `/setcommands all all` in private. An optional `/setcommands all all preview` shows the operation count without contacting Telegram. Apply again if any updates fail. Restarting the bot alone does not change menus already stored by Telegram. A 3.2.0 installation whose menus were already refreshed needs no menu changes for 3.2.1.
 
 The group menu publishes `/settings` only to `botCommandScopeChatAdmins`. Telegram includes the group's creator and administrators in this scope. The bot checks current membership when somebody types the command or opens the panel. In private, manually typing `/settings` lists the groups the user can manage. The private command menu keeps its existing `/groups` and `/preferences` entries. The `groups` and `group_admins` selectors both update the administrator menu and clean the old public menus.
 

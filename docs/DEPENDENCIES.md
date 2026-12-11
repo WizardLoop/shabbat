@@ -8,7 +8,7 @@ The Docker image also builds the unmodified igbinary 3.2.16 PHP extension. It is
 
 ## Reproduce the evidence
 
-Run in an isolated repository root with the locked dependencies installed, using the documented PHP requirements and Composer 2.11.3:
+Run in an isolated repository root with the locked dependencies installed, using the documented PHP requirements and Composer 2.11.4:
 
     composer validate --strict --no-check-all
     composer show --locked --format=json
