@@ -16,7 +16,7 @@
     "amphp/amp": "^3.1.1",
     "amphp/file": "^3.2",
     "amphp/http-client": "^5.3.4",
-    "danog/madelineproto": "8.23.1",
+    "danog/madelineproto": "8.24.4",
     "revolt/event-loop": "^1.0.7",
     "wizardloop/broadcastmanager": "~3.2.2"
   },
